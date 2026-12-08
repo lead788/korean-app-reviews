@@ -1,6 +1,6 @@
 {
   "name": "korean-app-reviews",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "앱의 사용자 리뷰와 평점을 조회하는 Node.js 라이브러리 | Look up user reviews and ratings of mobile apps.",
   "keywords": [
     "korean",
